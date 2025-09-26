@@ -1,0 +1,1 @@
+# Super-Trunfo-em-c_2-Desenvolvendo-a-L-gica-do-Jogo
